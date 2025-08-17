@@ -1,0 +1,12 @@
+{
+  "name": "oop-dev-card-generator",
+  "version": "1.0.0",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "1. Clone repo\r 2. Run `npm init -y`\r 3. (Optional) Install icons: `npm install @fortawesome/fontawesome-free`\r 4. Open `index.html` in browser"
+}
