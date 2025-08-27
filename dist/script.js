@@ -1,10 +1,10 @@
+"use strict";
 class DevCardManager {
-  constructor(data) {
-    this.data = data;
-  }
-
-  createCard(user) {
-    return `
+    constructor(data) {
+        this.data = data;
+    }
+    createCard(user) {
+        return `
       <div class="card">
         <img src="${user.pictureUrl}" alt="${user.username}" width="100">
         <h2>${user.username}</h2>
@@ -19,19 +19,19 @@ class DevCardManager {
         <p><strong>Bio:</strong> ${user.bio}</p>
       </div>
     `;
-  }
-
-  displayCards() {
-    const container = document.getElementById("display");
-    container.innerHTML = this.data.map(dev => this.createCard(dev)).join('');
-  }
+    }
+    displayCards() {
+        const container = document.getElementById("display");
+        if (container) {
+            container.innerHTML = this.data.map(dev => this.createCard(dev)).join('');
+        }
+    }
 }
-
 // Fetch JSON file
 fetch("devData.json")
-  .then(response => response.json())
-  .then(data => {
+    .then(response => response.json())
+    .then(data => {
     const list = new DevCardManager(data);
     list.displayCards();
-  })
-  .catch(error => console.error("Error loading JSON:", error));
+})
+    .catch(error => console.error("Error loading JSON:", error));

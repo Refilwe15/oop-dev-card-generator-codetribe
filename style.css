@@ -1,9 +1,9 @@
 body {
   font-family: Arial, sans-serif;
-  background: #660000;
+  background: rgb(241, 235, 235);
   padding: 20px;
   text-align: center;
-  color : white;
+  color : rgb(0, 0, 0);
 }
 
 #display {
@@ -16,7 +16,7 @@ h2{
     text-align : center;
 }
 .card {
-  background: #7d1919;
+  background: white;
   border-radius: 10px;
   box-shadow: 0 2px 5px rgba(0,0,0,0.2);
   padding: 15px;

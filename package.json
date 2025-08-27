@@ -8,5 +8,8 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "description": "1. Clone repo\r 2. Run `npm init -y`\r 3. (Optional) Install icons: `npm install @fortawesome/fontawesome-free`\r 4. Open `index.html` in browser"
+  "description": "1. Clone repo\r 2. Run `npm init -y`\r 3. (Optional) Install icons: `npm install @fortawesome/fontawesome-free`\r 4. Open `index.html` in browser",
+  "devDependencies": {
+    "typescript": "^5.9.2"
+  }
 }
